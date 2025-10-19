@@ -1,0 +1,28 @@
+# Database Forensic Analysis Tool Dependencies
+
+# Core dependencies
+sqlite3  # Built-in Python module
+hashlib  # Built-in Python module
+struct   # Built-in Python module
+datetime # Built-in Python module
+json     # Built-in Python module
+argparse # Built-in Python module
+pathlib  # Built-in Python module
+typing   # Built-in Python module
+dataclasses # Built-in Python module
+collections # Built-in Python module
+re       # Built-in Python module
+os       # Built-in Python module
+sys      # Built-in Python module
+
+# Optional dependencies for enhanced functionality
+# Uncomment these if you want to add support for other database types
+# psycopg2-binary>=2.9.0  # PostgreSQL support
+# PyMySQL>=1.0.0          # MySQL support
+# pyodbc>=4.0.0           # SQL Server support
+# cx_Oracle>=8.0.0        # Oracle support
+
+# Additional forensic tools
+# python-magic>=0.4.0     # File type detection
+# pillow>=8.0.0           # Image analysis
+# cryptography>=3.0.0     # Encryption/decryption

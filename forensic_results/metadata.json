@@ -1,0 +1,113 @@
+{
+  "db_type": "SQLite",
+  "file_size": 12288,
+  "creation_time": "2025-10-18T22:26:34.728805",
+  "modification_time": "2025-10-18T22:26:34.745221",
+  "checksum_md5": "97a1a25a3e890768cd5603c6e7c3401b",
+  "checksum_sha256": "9ef6d207eeb97786364b12252f1212bdf1f1ca107f35861c43781998948491c8",
+  "table_count": 2,
+  "record_count": 6,
+  "schema_info": {
+    "version": null,
+    "page_size": 4096,
+    "page_count": 3,
+    "freelist_count": 0,
+    "schema_cookie": null,
+    "schema_format": null,
+    "tables": [
+      {
+        "name": "users",
+        "columns": [
+          [
+            0,
+            "id",
+            "INTEGER",
+            0,
+            null,
+            1
+          ],
+          [
+            1,
+            "username",
+            "TEXT",
+            0,
+            null,
+            0
+          ],
+          [
+            2,
+            "email",
+            "TEXT",
+            0,
+            null,
+            0
+          ],
+          [
+            3,
+            "phone",
+            "TEXT",
+            0,
+            null,
+            0
+          ],
+          [
+            4,
+            "created_at",
+            "TIMESTAMP",
+            0,
+            "CURRENT_TIMESTAMP",
+            0
+          ]
+        ],
+        "row_count": 3
+      },
+      {
+        "name": "messages",
+        "columns": [
+          [
+            0,
+            "id",
+            "INTEGER",
+            0,
+            null,
+            1
+          ],
+          [
+            1,
+            "user_id",
+            "INTEGER",
+            0,
+            null,
+            0
+          ],
+          [
+            2,
+            "message",
+            "TEXT",
+            0,
+            null,
+            0
+          ],
+          [
+            3,
+            "url",
+            "TEXT",
+            0,
+            null,
+            0
+          ],
+          [
+            4,
+            "created_at",
+            "TIMESTAMP",
+            0,
+            "CURRENT_TIMESTAMP",
+            0
+          ]
+        ],
+        "row_count": 3
+      }
+    ],
+    "user_version": 0
+  }
+}

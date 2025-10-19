@@ -1,0 +1,191 @@
+{
+  "db_type": "SQLite",
+  "file_size": 16384,
+  "creation_time": "2025-10-18T22:26:12.539698",
+  "modification_time": "2025-10-18T22:26:12.553691",
+  "checksum_md5": "27ea3a7a0bc69b833e4cdb298d63c7fe",
+  "checksum_sha256": "78067bbbc6a29f67e79baf097e79a9b2f3f105466076b155231017fc6f034b11",
+  "table_count": 3,
+  "record_count": 16,
+  "schema_info": {
+    "version": null,
+    "page_size": 4096,
+    "page_count": 4,
+    "freelist_count": 0,
+    "schema_cookie": null,
+    "schema_format": null,
+    "tables": [
+      {
+        "name": "users",
+        "columns": [
+          [
+            0,
+            "id",
+            "INTEGER",
+            0,
+            null,
+            1
+          ],
+          [
+            1,
+            "username",
+            "TEXT",
+            1,
+            null,
+            0
+          ],
+          [
+            2,
+            "email",
+            "TEXT",
+            1,
+            null,
+            0
+          ],
+          [
+            3,
+            "created_at",
+            "TIMESTAMP",
+            0,
+            "CURRENT_TIMESTAMP",
+            0
+          ],
+          [
+            4,
+            "last_login",
+            "TIMESTAMP",
+            0,
+            null,
+            0
+          ],
+          [
+            5,
+            "is_active",
+            "BOOLEAN",
+            0,
+            "1",
+            0
+          ]
+        ],
+        "row_count": 5
+      },
+      {
+        "name": "posts",
+        "columns": [
+          [
+            0,
+            "id",
+            "INTEGER",
+            0,
+            null,
+            1
+          ],
+          [
+            1,
+            "user_id",
+            "INTEGER",
+            0,
+            null,
+            0
+          ],
+          [
+            2,
+            "title",
+            "TEXT",
+            1,
+            null,
+            0
+          ],
+          [
+            3,
+            "content",
+            "TEXT",
+            0,
+            null,
+            0
+          ],
+          [
+            4,
+            "created_at",
+            "TIMESTAMP",
+            0,
+            "CURRENT_TIMESTAMP",
+            0
+          ],
+          [
+            5,
+            "updated_at",
+            "TIMESTAMP",
+            0,
+            null,
+            0
+          ]
+        ],
+        "row_count": 5
+      },
+      {
+        "name": "audit_log",
+        "columns": [
+          [
+            0,
+            "id",
+            "INTEGER",
+            0,
+            null,
+            1
+          ],
+          [
+            1,
+            "table_name",
+            "TEXT",
+            1,
+            null,
+            0
+          ],
+          [
+            2,
+            "operation",
+            "TEXT",
+            1,
+            null,
+            0
+          ],
+          [
+            3,
+            "record_id",
+            "INTEGER",
+            0,
+            null,
+            0
+          ],
+          [
+            4,
+            "timestamp",
+            "TIMESTAMP",
+            0,
+            "CURRENT_TIMESTAMP",
+            0
+          ],
+          [
+            5,
+            "old_values",
+            "TEXT",
+            0,
+            null,
+            0
+          ],
+          [
+            6,
+            "new_values",
+            "TEXT",
+            0,
+            null,
+            0
+          ]
+        ],
+        "row_count": 6
+      }
+    ],
+    "user_version": 0
+  }
+}

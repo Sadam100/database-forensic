@@ -1,0 +1,305 @@
+{
+  "report_metadata": {
+    "type": "timeline_report",
+    "generated_at": "2025-10-18T22:25:20.067677",
+    "investigator": {
+      "name": "Detective Sarah Johnson",
+      "organization": "Cyber Crime Investigation Unit",
+      "case_number": "CC-2024-001",
+      "analysis_date": "2025-10-18 22:25:20.055826",
+      "contact_email": null,
+      "contact_phone": null
+    }
+  },
+  "timeline_data": [
+    {
+      "timestamp": "2024-01-10 09:00",
+      "activity_count": 2,
+      "activities": [
+        {
+          "table": "users",
+          "operation": "SELECT",
+          "record_id": "0",
+          "is_deleted": false,
+          "data_preview": "{'id': 1, 'username': 'admin', 'email': 'admin@company.com', 'phone': '+1-555-123-4567', 'ssn': '123..."
+        },
+        {
+          "table": "audit_log",
+          "operation": "SELECT",
+          "record_id": "0",
+          "is_deleted": false,
+          "data_preview": "{'id': 1, 'table_name': 'users', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'timestamp': '..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-11 10:15",
+      "activity_count": 2,
+      "activities": [
+        {
+          "table": "users",
+          "operation": "SELECT",
+          "record_id": "1",
+          "is_deleted": false,
+          "data_preview": "{'id': 2, 'username': 'john_doe', 'email': 'john.doe@email.com', 'phone': '(555) 987-6543', 'ssn': '..."
+        },
+        {
+          "table": "audit_log",
+          "operation": "SELECT",
+          "record_id": "1",
+          "is_deleted": false,
+          "data_preview": "{'id': 2, 'table_name': 'users', 'operation': 'INSERT', 'record_id': 2, 'user_id': 1, 'timestamp': '..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-12 11:30",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "users",
+          "operation": "SELECT",
+          "record_id": "2",
+          "is_deleted": false,
+          "data_preview": "{'id': 3, 'username': 'jane_smith', 'email': 'jane.smith@example.org', 'phone': '555.123.4567', 'ssn..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-13 14:20",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "users",
+          "operation": "SELECT",
+          "record_id": "3",
+          "is_deleted": false,
+          "data_preview": "{'id': 4, 'username': 'bob_wilson', 'email': 'bob@test.net', 'phone': '+1 555 999 8888', 'ssn': '789..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-14 15:45",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "users",
+          "operation": "SELECT",
+          "record_id": "4",
+          "is_deleted": false,
+          "data_preview": "{'id': 5, 'username': 'alice_brown', 'email': 'alice@domain.com', 'phone': '555-111-2222', 'ssn': '2..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 10:00",
+      "activity_count": 2,
+      "activities": [
+        {
+          "table": "messages",
+          "operation": "SELECT",
+          "record_id": "3",
+          "is_deleted": false,
+          "data_preview": "{'id': 4, 'user_id': 4, 'message': 'My SSN is 789-01-2345 and credit card is 6011-1111-1111-1117', '..."
+        },
+        {
+          "table": "audit_log",
+          "operation": "SELECT",
+          "record_id": "3",
+          "is_deleted": false,
+          "data_preview": "{'id': 4, 'table_name': 'users', 'operation': 'DELETE', 'record_id': 4, 'user_id': 1, 'timestamp': '..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 10:15",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "transactions",
+          "operation": "SELECT",
+          "record_id": "3",
+          "is_deleted": false,
+          "data_preview": "{'id': 4, 'user_id': 4, 'amount': 1200.0, 'credit_card': '6011-1111-1111-1117', 'merchant': 'Suspici..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 12:50",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "messages",
+          "operation": "SELECT",
+          "record_id": "2",
+          "is_deleted": false,
+          "data_preview": "{'id': 3, 'user_id': 3, 'message': 'Contact me at jane.smith@example.org or call 555.123.4567', 'url..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 13:00",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "transactions",
+          "operation": "SELECT",
+          "record_id": "2",
+          "is_deleted": false,
+          "data_preview": "{'id': 3, 'user_id': 3, 'amount': 75.25, 'credit_card': '3782-822463-10005', 'merchant': 'Target', '..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 14:35",
+      "activity_count": 2,
+      "activities": [
+        {
+          "table": "messages",
+          "operation": "SELECT",
+          "record_id": "0",
+          "is_deleted": false,
+          "data_preview": "{'id': 1, 'user_id': 1, 'message': 'Check out this website: https://www.example.com for more info', ..."
+        },
+        {
+          "table": "audit_log",
+          "operation": "SELECT",
+          "record_id": "4",
+          "is_deleted": false,
+          "data_preview": "{'id': 5, 'table_name': 'messages', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'timestamp'..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 14:40",
+      "activity_count": 2,
+      "activities": [
+        {
+          "table": "transactions",
+          "operation": "SELECT",
+          "record_id": "0",
+          "is_deleted": false,
+          "data_preview": "{'id': 1, 'user_id': 1, 'amount': 99.99, 'credit_card': '4111-1111-1111-1111', 'merchant': 'Amazon',..."
+        },
+        {
+          "table": "audit_log",
+          "operation": "SELECT",
+          "record_id": "5",
+          "is_deleted": false,
+          "data_preview": "{'id': 6, 'table_name': 'transactions', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'timest..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 16:20",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "audit_log",
+          "operation": "SELECT",
+          "record_id": "2",
+          "is_deleted": false,
+          "data_preview": "{'id': 3, 'table_name': 'users', 'operation': 'UPDATE', 'record_id': 2, 'user_id': 2, 'timestamp': '..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 16:25",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "messages",
+          "operation": "SELECT",
+          "record_id": "1",
+          "is_deleted": false,
+          "data_preview": "{'id': 2, 'user_id': 2, 'message': 'Visit http://malicious-site.com for free money!', 'url': 'http:/..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 16:30",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "transactions",
+          "operation": "SELECT",
+          "record_id": "1",
+          "is_deleted": false,
+          "data_preview": "{'id': 2, 'user_id': 2, 'amount': 250.5, 'credit_card': '5555-4444-3333-2222', 'merchant': 'Best Buy..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 17:35",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "messages",
+          "operation": "SELECT",
+          "record_id": "4",
+          "is_deleted": false,
+          "data_preview": "{'id': 5, 'user_id': 5, 'message': 'Secure message: alice@domain.com', 'url': 'https://secure.exampl..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 17:40",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "transactions",
+          "operation": "SELECT",
+          "record_id": "4",
+          "is_deleted": false,
+          "data_preview": "{'id': 5, 'user_id': 5, 'amount': 45.99, 'credit_card': '4000-0000-0000-0002', 'merchant': 'Walmart'..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 18:00",
+      "activity_count": 2,
+      "activities": [
+        {
+          "table": "users",
+          "operation": "SELECT",
+          "record_id": "5",
+          "is_deleted": false,
+          "data_preview": "{'id': 6, 'username': 'suspicious_user', 'email': 'hacker@evil.com', 'phone': '555-666-7777', 'ssn':..."
+        },
+        {
+          "table": "audit_log",
+          "operation": "SELECT",
+          "record_id": "6",
+          "is_deleted": false,
+          "data_preview": "{'id': 7, 'table_name': 'users', 'operation': 'INSERT', 'record_id': 6, 'user_id': 6, 'timestamp': '..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 18:10",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "messages",
+          "operation": "SELECT",
+          "record_id": "5",
+          "is_deleted": false,
+          "data_preview": "{'id': 6, 'user_id': 6, 'message': 'Evil message with malicious URL: http://evil.com/steal-data', 'u..."
+        }
+      ]
+    },
+    {
+      "timestamp": "2024-01-15 18:15",
+      "activity_count": 1,
+      "activities": [
+        {
+          "table": "transactions",
+          "operation": "SELECT",
+          "record_id": "5",
+          "is_deleted": false,
+          "data_preview": "{'id': 6, 'user_id': 6, 'amount': 9999.99, 'credit_card': '0000-0000-0000-0000', 'merchant': 'Evil C..."
+        }
+      ]
+    }
+  ]
+}

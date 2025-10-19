@@ -1,0 +1,171 @@
+DATABASE FORENSIC ANALYSIS REPORT
+
+Investigator Information
+Name,Detective Sarah Johnson
+Organization,Cyber Crime Investigation Unit
+Case Number,CC-2024-001
+Analysis Date,2025-10-18 22:25:20
+
+Chain of Custody
+Evidence ID,EVIDENCE-DB-001
+Description,Database file: C:\Users\shussain\AppData\Local\Temp\tmp5pi0h6x5.db
+Location Found,Digital evidence
+Collected By,Detective Sarah Johnson
+Collection Date,2025-10-18 22:25:20
+Collection Method,Digital forensics tool
+Storage Location,Secure digital storage
+
+Database Metadata
+Database Type,SQLite
+File Size (bytes),28672
+Creation Time,2025-10-18T22:25:19.978239
+Modification Time,2025-10-18T22:25:19.996563
+MD5 Checksum,be0b2bea916571d7c90956a5da7bf61b
+SHA256 Checksum,95decb6c21e2a8d3f0a709e373f67f16547d5aea54534719e9328ccc04efaecb
+Table Count,4
+Record Count,25
+
+Analysis Summary
+Total Tables,4
+Total Records,25
+Temporal Records Found,25
+Deleted Records Found,0
+Suspicious Patterns Found,132
+Search Results Count,132
+Analysis Duration (seconds),0.00
+File Integrity Verified,Yes
+
+Search Results
+Table Name,Column Name,Row ID,Matched Value,Context,Timestamp,Confidence Score
+users,email,1,admin@company.com,admin@company.com,2024-01-10 09:00:00,0.90
+users,email,5,alice@domain.com,alice@domain.com,2024-01-14 15:45:00,0.90
+users,email,4,bob@test.net,bob@test.net,2024-01-13 14:20:00,0.90
+users,email,6,hacker@evil.com,hacker@evil.com,2024-01-15 18:00:00,0.90
+users,email,3,jane.smith@example.org,jane.smith@example.org,2024-01-12 11:30:00,0.90
+users,email,2,john.doe@email.com,john.doe@email.com,2024-01-11 10:15:00,0.90
+messages,message,3,jane.smith@example.org,Contact me at jane.smith@example.org or call 555.123.4567,2024-01-15 12:50:00,0.90
+messages,message,5,alice@domain.com,Secure message: alice@domain.com,2024-01-15 17:35:00,0.90
+audit_log,old_values,4,bob@test.net,"... ""bob_wilson"", ""email"": ""bob@test.net""}",2024-01-15 10:00:00,0.90
+audit_log,new_values,1,admin@company.com,"...ame"": ""admin"", ""email"": ""admin@company.com""}",2024-01-10 09:00:00,0.90
+audit_log,new_values,2,john.doe@email.com,"..."": ""john_doe"", ""email"": ""john.doe@email.com""}",2024-01-11 10:15:00,0.90
+audit_log,new_values,7,hacker@evil.com,"...picious_user"", ""email"": ""hacker@evil.com""}",2024-01-15 18:00:00,0.90
+messages,message,1,https://www.example.com,Check out this website: https://www.example.com for more info,2024-01-15 14:35:00,0.80
+messages,message,2,http://malicious-site.com,Visit http://malicious-site.com for free money!,2024-01-15 16:25:00,0.80
+messages,message,6,http://evil.com/steal,...sage with malicious URL: http://evil.com/steal-data,2024-01-15 18:10:00,0.80
+messages,url,1,https://www.example.com,https://www.example.com,2024-01-15 14:35:00,0.80
+messages,url,2,http://malicious-site.com,http://malicious-site.com,2024-01-15 16:25:00,0.80
+messages,url,3,https://contact.example.org,https://contact.example.org,2024-01-15 12:50:00,0.80
+messages,url,4,https://phishing-site.com,https://phishing-site.com,2024-01-15 10:00:00,0.80
+messages,url,5,https://secure.example.com,https://secure.example.com,2024-01-15 17:35:00,0.80
+messages,url,6,http://evil.com/steal,http://evil.com/steal-data,2024-01-15 18:10:00,0.80
+audit_log,new_values,5,https://www.example.com,"...""Check out this website: https://www.example.com""}",2024-01-15 14:35:00,0.80
+users,ip_address,1,192.168.1.100,192.168.1.100,2024-01-10 09:00:00,0.70
+users,ip_address,2,10.0.0.1,10.0.0.1,2024-01-11 10:15:00,0.70
+users,ip_address,3,172.16.0.1,172.16.0.1,2024-01-12 11:30:00,0.70
+users,ip_address,4,203.0.113.1,203.0.113.1,2024-01-13 14:20:00,0.70
+users,ip_address,5,198.51.100.1,198.51.100.1,2024-01-14 15:45:00,0.70
+users,ip_address,6,192.168.1.666,192.168.1.666,2024-01-15 18:00:00,0.70
+messages,ip_address,1,192.168.1.100,192.168.1.100,2024-01-15 14:35:00,0.70
+messages,ip_address,2,10.0.0.1,10.0.0.1,2024-01-15 16:25:00,0.70
+messages,ip_address,3,172.16.0.1,172.16.0.1,2024-01-15 12:50:00,0.70
+messages,ip_address,4,203.0.113.1,203.0.113.1,2024-01-15 10:00:00,0.70
+messages,ip_address,5,198.51.100.1,198.51.100.1,2024-01-15 17:35:00,0.70
+messages,ip_address,6,192.168.1.666,192.168.1.666,2024-01-15 18:10:00,0.70
+audit_log,ip_address,1,192.168.1.100,192.168.1.100,2024-01-10 09:00:00,0.70
+audit_log,ip_address,2,10.0.0.1,10.0.0.1,2024-01-11 10:15:00,0.70
+audit_log,ip_address,3,10.0.0.1,10.0.0.1,2024-01-15 16:20:00,0.70
+audit_log,ip_address,4,192.168.1.100,192.168.1.100,2024-01-15 10:00:00,0.70
+audit_log,ip_address,5,192.168.1.100,192.168.1.100,2024-01-15 14:35:00,0.70
+audit_log,ip_address,6,192.168.1.100,192.168.1.100,2024-01-15 14:40:00,0.70
+audit_log,ip_address,7,192.168.1.666,192.168.1.666,2024-01-15 18:00:00,0.70
+users,phone,1,+1-555-123-4567,+1-555-123-4567,2024-01-10 09:00:00,0.80
+users,phone,2,(555) 987-6543,(555) 987-6543,2024-01-11 10:15:00,0.80
+users,phone,3,555.123.4567,555.123.4567,2024-01-12 11:30:00,0.80
+users,phone,4,+1 555 999 8888,+1 555 999 8888,2024-01-13 14:20:00,0.80
+users,phone,5,555-111-2222,555-111-2222,2024-01-14 15:45:00,0.80
+users,phone,6,555-666-7777,555-666-7777,2024-01-15 18:00:00,0.80
+users,credit_card,3,822463-1000,3782-822463-10005,2024-01-12 11:30:00,0.80
+messages,message,3,555.123.4567,...mith@example.org or call 555.123.4567,2024-01-15 12:50:00,0.80
+transactions,credit_card,3,822463-1000,3782-822463-10005,2024-01-15 13:00:00,0.80
+users,ssn,1,123-45-6789,123-45-6789,2024-01-10 09:00:00,0.90
+users,ssn,2,987-65-4321,987-65-4321,2024-01-11 10:15:00,0.90
+users,ssn,3,456-78-9012,456-78-9012,2024-01-12 11:30:00,0.90
+users,ssn,4,789-01-2345,789-01-2345,2024-01-13 14:20:00,0.90
+users,ssn,5,234-56-7890,234-56-7890,2024-01-14 15:45:00,0.90
+users,ssn,6,000-00-0000,000-00-0000,2024-01-15 18:00:00,0.90
+messages,message,4,789-01-2345,My SSN is 789-01-2345 and credit card is 6011-...,2024-01-15 10:00:00,0.90
+users,email,1,admin@company.com,admin@company.com,2024-01-10 09:00:00,0.90
+users,email,5,alice@domain.com,alice@domain.com,2024-01-14 15:45:00,0.90
+users,email,4,bob@test.net,bob@test.net,2024-01-13 14:20:00,0.90
+users,email,6,hacker@evil.com,hacker@evil.com,2024-01-15 18:00:00,0.90
+users,email,3,jane.smith@example.org,jane.smith@example.org,2024-01-12 11:30:00,0.90
+users,email,2,john.doe@email.com,john.doe@email.com,2024-01-11 10:15:00,0.90
+messages,message,3,jane.smith@example.org,Contact me at jane.smith@example.org or call 555.123.4567,2024-01-15 12:50:00,0.90
+messages,message,5,alice@domain.com,Secure message: alice@domain.com,2024-01-15 17:35:00,0.90
+audit_log,old_values,4,bob@test.net,"... ""bob_wilson"", ""email"": ""bob@test.net""}",2024-01-15 10:00:00,0.90
+audit_log,new_values,1,admin@company.com,"...ame"": ""admin"", ""email"": ""admin@company.com""}",2024-01-10 09:00:00,0.90
+audit_log,new_values,2,john.doe@email.com,"..."": ""john_doe"", ""email"": ""john.doe@email.com""}",2024-01-11 10:15:00,0.90
+audit_log,new_values,7,hacker@evil.com,"...picious_user"", ""email"": ""hacker@evil.com""}",2024-01-15 18:00:00,0.90
+messages,message,1,https://www.example.com,Check out this website: https://www.example.com for more info,2024-01-15 14:35:00,0.80
+messages,message,2,http://malicious-site.com,Visit http://malicious-site.com for free money!,2024-01-15 16:25:00,0.80
+messages,message,6,http://evil.com/steal,...sage with malicious URL: http://evil.com/steal-data,2024-01-15 18:10:00,0.80
+messages,url,1,https://www.example.com,https://www.example.com,2024-01-15 14:35:00,0.80
+messages,url,2,http://malicious-site.com,http://malicious-site.com,2024-01-15 16:25:00,0.80
+messages,url,3,https://contact.example.org,https://contact.example.org,2024-01-15 12:50:00,0.80
+messages,url,4,https://phishing-site.com,https://phishing-site.com,2024-01-15 10:00:00,0.80
+messages,url,5,https://secure.example.com,https://secure.example.com,2024-01-15 17:35:00,0.80
+messages,url,6,http://evil.com/steal,http://evil.com/steal-data,2024-01-15 18:10:00,0.80
+audit_log,new_values,5,https://www.example.com,"...""Check out this website: https://www.example.com""}",2024-01-15 14:35:00,0.80
+users,ip_address,1,192.168.1.100,192.168.1.100,2024-01-10 09:00:00,0.70
+users,ip_address,2,10.0.0.1,10.0.0.1,2024-01-11 10:15:00,0.70
+users,ip_address,3,172.16.0.1,172.16.0.1,2024-01-12 11:30:00,0.70
+users,ip_address,4,203.0.113.1,203.0.113.1,2024-01-13 14:20:00,0.70
+users,ip_address,5,198.51.100.1,198.51.100.1,2024-01-14 15:45:00,0.70
+users,ip_address,6,192.168.1.666,192.168.1.666,2024-01-15 18:00:00,0.70
+messages,ip_address,1,192.168.1.100,192.168.1.100,2024-01-15 14:35:00,0.70
+messages,ip_address,2,10.0.0.1,10.0.0.1,2024-01-15 16:25:00,0.70
+messages,ip_address,3,172.16.0.1,172.16.0.1,2024-01-15 12:50:00,0.70
+messages,ip_address,4,203.0.113.1,203.0.113.1,2024-01-15 10:00:00,0.70
+messages,ip_address,5,198.51.100.1,198.51.100.1,2024-01-15 17:35:00,0.70
+messages,ip_address,6,192.168.1.666,192.168.1.666,2024-01-15 18:10:00,0.70
+audit_log,ip_address,1,192.168.1.100,192.168.1.100,2024-01-10 09:00:00,0.70
+audit_log,ip_address,2,10.0.0.1,10.0.0.1,2024-01-11 10:15:00,0.70
+audit_log,ip_address,3,10.0.0.1,10.0.0.1,2024-01-15 16:20:00,0.70
+audit_log,ip_address,4,192.168.1.100,192.168.1.100,2024-01-15 10:00:00,0.70
+audit_log,ip_address,5,192.168.1.100,192.168.1.100,2024-01-15 14:35:00,0.70
+audit_log,ip_address,6,192.168.1.100,192.168.1.100,2024-01-15 14:40:00,0.70
+audit_log,ip_address,7,192.168.1.666,192.168.1.666,2024-01-15 18:00:00,0.70
+users,phone,1,+1-555-123-4567,+1-555-123-4567,2024-01-10 09:00:00,0.80
+users,phone,2,(555) 987-6543,(555) 987-6543,2024-01-11 10:15:00,0.80
+users,phone,3,555.123.4567,555.123.4567,2024-01-12 11:30:00,0.80
+users,phone,4,+1 555 999 8888,+1 555 999 8888,2024-01-13 14:20:00,0.80
+users,phone,5,555-111-2222,555-111-2222,2024-01-14 15:45:00,0.80
+users,phone,6,555-666-7777,555-666-7777,2024-01-15 18:00:00,0.80
+users,credit_card,3,822463-1000,3782-822463-10005,2024-01-12 11:30:00,0.80
+messages,message,3,555.123.4567,...mith@example.org or call 555.123.4567,2024-01-15 12:50:00,0.80
+transactions,credit_card,3,822463-1000,3782-822463-10005,2024-01-15 13:00:00,0.80
+users,ssn,1,123-45-6789,123-45-6789,2024-01-10 09:00:00,0.90
+users,ssn,2,987-65-4321,987-65-4321,2024-01-11 10:15:00,0.90
+users,ssn,3,456-78-9012,456-78-9012,2024-01-12 11:30:00,0.90
+users,ssn,4,789-01-2345,789-01-2345,2024-01-13 14:20:00,0.90
+users,ssn,5,234-56-7890,234-56-7890,2024-01-14 15:45:00,0.90
+users,ssn,6,000-00-0000,000-00-0000,2024-01-15 18:00:00,0.90
+messages,message,4,789-01-2345,My SSN is 789-01-2345 and credit card is 6011-...,2024-01-15 10:00:00,0.90
+users,email,6,hacker@evil.com,hacker@evil.com,2024-01-15 18:00:00,0.80
+users,email,6,hacker@evil.com,hacker@evil.com,2024-01-15 18:00:00,0.80
+messages,message,2,Visit http://malicious-site.com for free money!,Visit http://malicious-site.com for free money!,2024-01-15 16:25:00,0.80
+messages,message,6,Evil message with malicious URL: http://evil.com/steal-data,Evil message with malicious U...,2024-01-15 18:10:00,0.80
+messages,message,6,Evil message with malicious URL: http://evil.com/steal-data,Evil message with malicious URL: http://evil.com/ste...,2024-01-15 18:10:00,0.80
+messages,message,6,Evil message with malicious URL: http://evil.com/steal-data,...ous URL: http://evil.com/steal-data,2024-01-15 18:10:00,0.80
+messages,url,2,http://malicious-site.com,http://malicious-site.com,2024-01-15 16:25:00,0.80
+messages,url,4,https://phishing-site.com,https://phishing-site.com,2024-01-15 10:00:00,0.80
+messages,url,6,http://evil.com/steal-data,http://evil.com/steal-data,2024-01-15 18:10:00,0.80
+messages,url,6,http://evil.com/steal-data,http://evil.com/steal-data,2024-01-15 18:10:00,0.80
+transactions,merchant,6,Evil Corp,Evil Corp,2024-01-15 18:15:00,0.80
+audit_log,user_agent,7,Evil Browser/1.0,Evil Browser/1.0,2024-01-15 18:00:00,0.80
+audit_log,new_values,7,"{""username"": ""suspicious_user"", ""email"": ""hacker@evil.com""}","...picious_user"", ""email"": ""hacker@evil.com""}",2024-01-15 18:00:00,0.80
+audit_log,new_values,7,"{""username"": ""suspicious_user"", ""email"": ""hacker@evil.com""}","..._user"", ""email"": ""hacker@evil.com""}",2024-01-15 18:00:00,0.80
+users,username,1,admin,admin,2024-01-10 09:00:00,1.00
+users,username,6,suspicious_user,suspicious_user,2024-01-15 18:00:00,0.80
+users,email,1,admin@company.com,admin@company.com,2024-01-10 09:00:00,0.80
+users,email,4,bob@test.net,bob@test.net,2024-01-13 14:20:00,0.80

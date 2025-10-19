@@ -1,0 +1,32 @@
+DATABASE FORENSIC TIMELINE REPORT
+
+Investigator,Detective Sarah Johnson
+Case Number,CC-2024-001
+Generated,2025-10-18 22:25:20
+
+Timestamp,Activity Count,Table,Operation,Record ID,Is Deleted,Data Preview
+2024-01-10 09:00,2,users,SELECT,0,False,"{'id': 1, 'username': 'admin', 'email': 'admin@company.com', 'phone': '+1-555-123-4567', 'ssn': '123"
+2024-01-10 09:00,2,audit_log,SELECT,0,False,"{'id': 1, 'table_name': 'users', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'timestamp': '"
+2024-01-11 10:15,2,users,SELECT,1,False,"{'id': 2, 'username': 'john_doe', 'email': 'john.doe@email.com', 'phone': '(555) 987-6543', 'ssn': '"
+2024-01-11 10:15,2,audit_log,SELECT,1,False,"{'id': 2, 'table_name': 'users', 'operation': 'INSERT', 'record_id': 2, 'user_id': 1, 'timestamp': '"
+2024-01-12 11:30,1,users,SELECT,2,False,"{'id': 3, 'username': 'jane_smith', 'email': 'jane.smith@example.org', 'phone': '555.123.4567', 'ssn"
+2024-01-13 14:20,1,users,SELECT,3,False,"{'id': 4, 'username': 'bob_wilson', 'email': 'bob@test.net', 'phone': '+1 555 999 8888', 'ssn': '789"
+2024-01-14 15:45,1,users,SELECT,4,False,"{'id': 5, 'username': 'alice_brown', 'email': 'alice@domain.com', 'phone': '555-111-2222', 'ssn': '2"
+2024-01-15 10:00,2,messages,SELECT,3,False,"{'id': 4, 'user_id': 4, 'message': 'My SSN is 789-01-2345 and credit card is 6011-1111-1111-1117', '"
+2024-01-15 10:00,2,audit_log,SELECT,3,False,"{'id': 4, 'table_name': 'users', 'operation': 'DELETE', 'record_id': 4, 'user_id': 1, 'timestamp': '"
+2024-01-15 10:15,1,transactions,SELECT,3,False,"{'id': 4, 'user_id': 4, 'amount': 1200.0, 'credit_card': '6011-1111-1111-1117', 'merchant': 'Suspici"
+2024-01-15 12:50,1,messages,SELECT,2,False,"{'id': 3, 'user_id': 3, 'message': 'Contact me at jane.smith@example.org or call 555.123.4567', 'url"
+2024-01-15 13:00,1,transactions,SELECT,2,False,"{'id': 3, 'user_id': 3, 'amount': 75.25, 'credit_card': '3782-822463-10005', 'merchant': 'Target', '"
+2024-01-15 14:35,2,messages,SELECT,0,False,"{'id': 1, 'user_id': 1, 'message': 'Check out this website: https://www.example.com for more info', "
+2024-01-15 14:35,2,audit_log,SELECT,4,False,"{'id': 5, 'table_name': 'messages', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'timestamp'"
+2024-01-15 14:40,2,transactions,SELECT,0,False,"{'id': 1, 'user_id': 1, 'amount': 99.99, 'credit_card': '4111-1111-1111-1111', 'merchant': 'Amazon',"
+2024-01-15 14:40,2,audit_log,SELECT,5,False,"{'id': 6, 'table_name': 'transactions', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'timest"
+2024-01-15 16:20,1,audit_log,SELECT,2,False,"{'id': 3, 'table_name': 'users', 'operation': 'UPDATE', 'record_id': 2, 'user_id': 2, 'timestamp': '"
+2024-01-15 16:25,1,messages,SELECT,1,False,"{'id': 2, 'user_id': 2, 'message': 'Visit http://malicious-site.com for free money!', 'url': 'http:/"
+2024-01-15 16:30,1,transactions,SELECT,1,False,"{'id': 2, 'user_id': 2, 'amount': 250.5, 'credit_card': '5555-4444-3333-2222', 'merchant': 'Best Buy"
+2024-01-15 17:35,1,messages,SELECT,4,False,"{'id': 5, 'user_id': 5, 'message': 'Secure message: alice@domain.com', 'url': 'https://secure.exampl"
+2024-01-15 17:40,1,transactions,SELECT,4,False,"{'id': 5, 'user_id': 5, 'amount': 45.99, 'credit_card': '4000-0000-0000-0002', 'merchant': 'Walmart'"
+2024-01-15 18:00,2,users,SELECT,5,False,"{'id': 6, 'username': 'suspicious_user', 'email': 'hacker@evil.com', 'phone': '555-666-7777', 'ssn':"
+2024-01-15 18:00,2,audit_log,SELECT,6,False,"{'id': 7, 'table_name': 'users', 'operation': 'INSERT', 'record_id': 6, 'user_id': 6, 'timestamp': '"
+2024-01-15 18:10,1,messages,SELECT,5,False,"{'id': 6, 'user_id': 6, 'message': 'Evil message with malicious URL: http://evil.com/steal-data', 'u"
+2024-01-15 18:15,1,transactions,SELECT,5,False,"{'id': 6, 'user_id': 6, 'amount': 9999.99, 'credit_card': '0000-0000-0000-0000', 'merchant': 'Evil C"

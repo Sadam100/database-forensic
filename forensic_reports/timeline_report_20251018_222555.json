@@ -1,0 +1,15 @@
+{
+  "report_metadata": {
+    "type": "timeline_report",
+    "generated_at": "2025-10-18T22:25:55.779819",
+    "investigator": {
+      "name": "Detective Smith",
+      "organization": "Forensic Analysis Unit",
+      "case_number": "CASE-2024-001",
+      "analysis_date": "2025-10-18 22:25:55.776869",
+      "contact_email": null,
+      "contact_phone": null
+    }
+  },
+  "timeline_data": []
+}

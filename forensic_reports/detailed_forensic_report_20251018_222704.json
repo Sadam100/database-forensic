@@ -1,0 +1,434 @@
+{
+  "report_metadata": {
+    "generated_at": "2025-10-18T22:27:04.364304",
+    "report_version": "1.0",
+    "tool_version": "1.0"
+  },
+  "investigator_info": {
+    "name": "Detective Smith",
+    "organization": "Forensic Analysis Unit",
+    "case_number": "CASE-2024-001",
+    "analysis_date": "2025-10-18 22:27:04.363102",
+    "contact_email": null,
+    "contact_phone": null
+  },
+  "chain_of_custody": {
+    "evidence_id": "EVIDENCE-001",
+    "description": "Database file: test_database.db",
+    "location_found": "Digital evidence",
+    "collected_by": "Detective Smith",
+    "collection_date": "2025-10-18 22:27:04.363108",
+    "collection_method": "Digital forensics tool",
+    "storage_location": "Secure digital storage",
+    "custody_notes": null
+  },
+  "database_metadata": {
+    "db_type": "SQLite",
+    "file_size": 12288,
+    "creation_time": "2025-10-18T22:26:34.728805",
+    "modification_time": "2025-10-18T22:26:34.745221",
+    "checksum_md5": "97a1a25a3e890768cd5603c6e7c3401b",
+    "checksum_sha256": "9ef6d207eeb97786364b12252f1212bdf1f1ca107f35861c43781998948491c8",
+    "table_count": 2,
+    "record_count": 6,
+    "schema_info": {
+      "version": null,
+      "page_size": 4096,
+      "page_count": 3,
+      "freelist_count": 0,
+      "schema_cookie": null,
+      "schema_format": null,
+      "tables": [
+        {
+          "name": "users",
+          "columns": [
+            [
+              0,
+              "id",
+              "INTEGER",
+              0,
+              null,
+              1
+            ],
+            [
+              1,
+              "username",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              2,
+              "email",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              3,
+              "phone",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              4,
+              "created_at",
+              "TIMESTAMP",
+              0,
+              "CURRENT_TIMESTAMP",
+              0
+            ]
+          ],
+          "row_count": 3
+        },
+        {
+          "name": "messages",
+          "columns": [
+            [
+              0,
+              "id",
+              "INTEGER",
+              0,
+              null,
+              1
+            ],
+            [
+              1,
+              "user_id",
+              "INTEGER",
+              0,
+              null,
+              0
+            ],
+            [
+              2,
+              "message",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              3,
+              "url",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              4,
+              "created_at",
+              "TIMESTAMP",
+              0,
+              "CURRENT_TIMESTAMP",
+              0
+            ]
+          ],
+          "row_count": 3
+        }
+      ],
+      "user_version": 0
+    }
+  },
+  "analysis_summary": {
+    "total_tables": 2,
+    "total_records": 6,
+    "temporal_records_found": 6,
+    "deleted_records_found": 0,
+    "suspicious_patterns_found": 20,
+    "search_results_count": 20,
+    "analysis_duration": 0.0,
+    "file_integrity_verified": true
+  },
+  "search_results": [
+    {
+      "table_name": "users",
+      "column_name": "username",
+      "row_id": "1",
+      "matched_value": "admin",
+      "context": "admin",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 1.0
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "1",
+      "matched_value": "admin@company.com",
+      "context": "admin@company.com",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "2",
+      "matched_value": "john@example.com",
+      "context": "john@example.com",
+      "timestamp": "2024-01-15 11:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "1",
+      "matched_value": "Check out https://www.example.com for more info",
+      "context": "Check out https://www.example.com for more info",
+      "timestamp": "2024-01-15 10:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "2",
+      "matched_value": "Contact me at john@example.com or call 555-987-6543",
+      "context": "Contact me at john@example.com or call 555-987-6543",
+      "timestamp": "2024-01-15 11:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "1",
+      "matched_value": "https://www.example.com",
+      "context": "https://www.example.com",
+      "timestamp": "2024-01-15 10:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "2",
+      "matched_value": "https://contact.example.com",
+      "context": "https://contact.example.com",
+      "timestamp": "2024-01-15 11:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "1",
+      "matched_value": "admin@company.com",
+      "context": "admin@company.com",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "2",
+      "matched_value": "john@example.com",
+      "context": "john@example.com",
+      "timestamp": "2024-01-15 11:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "3",
+      "matched_value": "jane@test.org",
+      "context": "jane@test.org",
+      "timestamp": "2024-01-15 12:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "2",
+      "matched_value": "john@example.com",
+      "context": "Contact me at john@example.com or call 555-987-6543",
+      "timestamp": "2024-01-15 11:30:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "1",
+      "matched_value": "https://www.example.com",
+      "context": "Check out https://www.example.com for more info",
+      "timestamp": "2024-01-15 10:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "3",
+      "matched_value": "http://test.org",
+      "context": "Visit http://test.org for details",
+      "timestamp": "2024-01-15 12:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "1",
+      "matched_value": "https://www.example.com",
+      "context": "https://www.example.com",
+      "timestamp": "2024-01-15 10:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "2",
+      "matched_value": "https://contact.example.com",
+      "context": "https://contact.example.com",
+      "timestamp": "2024-01-15 11:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "3",
+      "matched_value": "http://test.org",
+      "context": "http://test.org",
+      "timestamp": "2024-01-15 12:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "1",
+      "matched_value": "555-123-4567",
+      "context": "555-123-4567",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "2",
+      "matched_value": "555-987-6543",
+      "context": "555-987-6543",
+      "timestamp": "2024-01-15 11:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "3",
+      "matched_value": "555-456-7890",
+      "context": "555-456-7890",
+      "timestamp": "2024-01-15 12:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "2",
+      "matched_value": "555-987-6543",
+      "context": "...john@example.com or call 555-987-6543",
+      "timestamp": "2024-01-15 11:30:00",
+      "confidence_score": 0.8
+    }
+  ],
+  "temporal_records": [
+    {
+      "table_name": "users",
+      "record_id": "0",
+      "timestamp": "2024-01-15T10:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 1,
+        "username": "admin",
+        "email": "admin@company.com",
+        "phone": "555-123-4567",
+        "created_at": "2024-01-15 10:00:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "users",
+      "record_id": "1",
+      "timestamp": "2024-01-15T11:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 2,
+        "username": "john",
+        "email": "john@example.com",
+        "phone": "555-987-6543",
+        "created_at": "2024-01-15 11:00:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "users",
+      "record_id": "2",
+      "timestamp": "2024-01-15T12:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 3,
+        "username": "jane",
+        "email": "jane@test.org",
+        "phone": "555-456-7890",
+        "created_at": "2024-01-15 12:00:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "0",
+      "timestamp": "2024-01-15T10:30:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 1,
+        "user_id": 1,
+        "message": "Check out https://www.example.com for more info",
+        "url": "https://www.example.com",
+        "created_at": "2024-01-15 10:30:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "1",
+      "timestamp": "2024-01-15T11:30:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 2,
+        "user_id": 2,
+        "message": "Contact me at john@example.com or call 555-987-6543",
+        "url": "https://contact.example.com",
+        "created_at": "2024-01-15 11:30:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "2",
+      "timestamp": "2024-01-15T12:30:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 3,
+        "user_id": 3,
+        "message": "Visit http://test.org for details",
+        "url": "http://test.org",
+        "created_at": "2024-01-15 12:30:00"
+      },
+      "is_deleted": false
+    }
+  ],
+  "deleted_records": [],
+  "findings_summary": {
+    "total_suspicious_patterns": 20,
+    "suspicious_patterns_by_table": {
+      "users": 9,
+      "messages": 11
+    },
+    "total_temporal_records": 6,
+    "temporal_records_by_table": {
+      "users": 3,
+      "messages": 3
+    },
+    "total_deleted_records": 0,
+    "deleted_records_by_table": {},
+    "high_confidence_findings": 5,
+    "medium_confidence_findings": 15,
+    "low_confidence_findings": 0
+  }
+}

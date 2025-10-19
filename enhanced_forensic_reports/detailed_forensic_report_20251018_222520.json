@@ -1,0 +1,1977 @@
+{
+  "report_metadata": {
+    "generated_at": "2025-10-18T22:25:20.058818",
+    "report_version": "1.0",
+    "tool_version": "1.0"
+  },
+  "investigator_info": {
+    "name": "Detective Sarah Johnson",
+    "organization": "Cyber Crime Investigation Unit",
+    "case_number": "CC-2024-001",
+    "analysis_date": "2025-10-18 22:25:20.055826",
+    "contact_email": null,
+    "contact_phone": null
+  },
+  "chain_of_custody": {
+    "evidence_id": "EVIDENCE-DB-001",
+    "description": "Database file: C:\\Users\\shussain\\AppData\\Local\\Temp\\tmp5pi0h6x5.db",
+    "location_found": "Digital evidence",
+    "collected_by": "Detective Sarah Johnson",
+    "collection_date": "2025-10-18 22:25:20.055831",
+    "collection_method": "Digital forensics tool",
+    "storage_location": "Secure digital storage",
+    "custody_notes": null
+  },
+  "database_metadata": {
+    "db_type": "SQLite",
+    "file_size": 28672,
+    "creation_time": "2025-10-18T22:25:19.978239",
+    "modification_time": "2025-10-18T22:25:19.996563",
+    "checksum_md5": "be0b2bea916571d7c90956a5da7bf61b",
+    "checksum_sha256": "95decb6c21e2a8d3f0a709e373f67f16547d5aea54534719e9328ccc04efaecb",
+    "table_count": 4,
+    "record_count": 25,
+    "schema_info": {
+      "version": null,
+      "page_size": 4096,
+      "page_count": 7,
+      "freelist_count": 0,
+      "schema_cookie": null,
+      "schema_format": null,
+      "tables": [
+        {
+          "name": "users",
+          "columns": [
+            [
+              0,
+              "id",
+              "INTEGER",
+              0,
+              null,
+              1
+            ],
+            [
+              1,
+              "username",
+              "TEXT",
+              1,
+              null,
+              0
+            ],
+            [
+              2,
+              "email",
+              "TEXT",
+              1,
+              null,
+              0
+            ],
+            [
+              3,
+              "phone",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              4,
+              "ssn",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              5,
+              "credit_card",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              6,
+              "ip_address",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              7,
+              "created_at",
+              "TIMESTAMP",
+              0,
+              "CURRENT_TIMESTAMP",
+              0
+            ],
+            [
+              8,
+              "last_login",
+              "TIMESTAMP",
+              0,
+              null,
+              0
+            ],
+            [
+              9,
+              "is_active",
+              "BOOLEAN",
+              0,
+              "1",
+              0
+            ]
+          ],
+          "row_count": 6
+        },
+        {
+          "name": "messages",
+          "columns": [
+            [
+              0,
+              "id",
+              "INTEGER",
+              0,
+              null,
+              1
+            ],
+            [
+              1,
+              "user_id",
+              "INTEGER",
+              0,
+              null,
+              0
+            ],
+            [
+              2,
+              "message",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              3,
+              "url",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              4,
+              "ip_address",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              5,
+              "created_at",
+              "TIMESTAMP",
+              0,
+              "CURRENT_TIMESTAMP",
+              0
+            ]
+          ],
+          "row_count": 6
+        },
+        {
+          "name": "transactions",
+          "columns": [
+            [
+              0,
+              "id",
+              "INTEGER",
+              0,
+              null,
+              1
+            ],
+            [
+              1,
+              "user_id",
+              "INTEGER",
+              0,
+              null,
+              0
+            ],
+            [
+              2,
+              "amount",
+              "REAL",
+              0,
+              null,
+              0
+            ],
+            [
+              3,
+              "credit_card",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              4,
+              "merchant",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              5,
+              "transaction_date",
+              "TIMESTAMP",
+              0,
+              "CURRENT_TIMESTAMP",
+              0
+            ]
+          ],
+          "row_count": 6
+        },
+        {
+          "name": "audit_log",
+          "columns": [
+            [
+              0,
+              "id",
+              "INTEGER",
+              0,
+              null,
+              1
+            ],
+            [
+              1,
+              "table_name",
+              "TEXT",
+              1,
+              null,
+              0
+            ],
+            [
+              2,
+              "operation",
+              "TEXT",
+              1,
+              null,
+              0
+            ],
+            [
+              3,
+              "record_id",
+              "INTEGER",
+              0,
+              null,
+              0
+            ],
+            [
+              4,
+              "user_id",
+              "INTEGER",
+              0,
+              null,
+              0
+            ],
+            [
+              5,
+              "timestamp",
+              "TIMESTAMP",
+              0,
+              "CURRENT_TIMESTAMP",
+              0
+            ],
+            [
+              6,
+              "ip_address",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              7,
+              "user_agent",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              8,
+              "old_values",
+              "TEXT",
+              0,
+              null,
+              0
+            ],
+            [
+              9,
+              "new_values",
+              "TEXT",
+              0,
+              null,
+              0
+            ]
+          ],
+          "row_count": 7
+        }
+      ],
+      "user_version": 0
+    }
+  },
+  "analysis_summary": {
+    "total_tables": 4,
+    "total_records": 25,
+    "temporal_records_found": 25,
+    "deleted_records_found": 0,
+    "suspicious_patterns_found": 132,
+    "search_results_count": 132,
+    "analysis_duration": 0.0,
+    "file_integrity_verified": true
+  },
+  "search_results": [
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "1",
+      "matched_value": "admin@company.com",
+      "context": "admin@company.com",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "5",
+      "matched_value": "alice@domain.com",
+      "context": "alice@domain.com",
+      "timestamp": "2024-01-14 15:45:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "4",
+      "matched_value": "bob@test.net",
+      "context": "bob@test.net",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "6",
+      "matched_value": "hacker@evil.com",
+      "context": "hacker@evil.com",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "3",
+      "matched_value": "jane.smith@example.org",
+      "context": "jane.smith@example.org",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "2",
+      "matched_value": "john.doe@email.com",
+      "context": "john.doe@email.com",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "3",
+      "matched_value": "jane.smith@example.org",
+      "context": "Contact me at jane.smith@example.org or call 555.123.4567",
+      "timestamp": "2024-01-15 12:50:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "5",
+      "matched_value": "alice@domain.com",
+      "context": "Secure message: alice@domain.com",
+      "timestamp": "2024-01-15 17:35:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "old_values",
+      "row_id": "4",
+      "matched_value": "bob@test.net",
+      "context": "... \"bob_wilson\", \"email\": \"bob@test.net\"}",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "1",
+      "matched_value": "admin@company.com",
+      "context": "...ame\": \"admin\", \"email\": \"admin@company.com\"}",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "2",
+      "matched_value": "john.doe@email.com",
+      "context": "...\": \"john_doe\", \"email\": \"john.doe@email.com\"}",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "7",
+      "matched_value": "hacker@evil.com",
+      "context": "...picious_user\", \"email\": \"hacker@evil.com\"}",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "1",
+      "matched_value": "https://www.example.com",
+      "context": "Check out this website: https://www.example.com for more info",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "2",
+      "matched_value": "http://malicious-site.com",
+      "context": "Visit http://malicious-site.com for free money!",
+      "timestamp": "2024-01-15 16:25:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "6",
+      "matched_value": "http://evil.com/steal",
+      "context": "...sage with malicious URL: http://evil.com/steal-data",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "1",
+      "matched_value": "https://www.example.com",
+      "context": "https://www.example.com",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "2",
+      "matched_value": "http://malicious-site.com",
+      "context": "http://malicious-site.com",
+      "timestamp": "2024-01-15 16:25:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "3",
+      "matched_value": "https://contact.example.org",
+      "context": "https://contact.example.org",
+      "timestamp": "2024-01-15 12:50:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "4",
+      "matched_value": "https://phishing-site.com",
+      "context": "https://phishing-site.com",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "5",
+      "matched_value": "https://secure.example.com",
+      "context": "https://secure.example.com",
+      "timestamp": "2024-01-15 17:35:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "6",
+      "matched_value": "http://evil.com/steal",
+      "context": "http://evil.com/steal-data",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "5",
+      "matched_value": "https://www.example.com",
+      "context": "...\"Check out this website: https://www.example.com\"}",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "1",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "2",
+      "matched_value": "10.0.0.1",
+      "context": "10.0.0.1",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "3",
+      "matched_value": "172.16.0.1",
+      "context": "172.16.0.1",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "4",
+      "matched_value": "203.0.113.1",
+      "context": "203.0.113.1",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "5",
+      "matched_value": "198.51.100.1",
+      "context": "198.51.100.1",
+      "timestamp": "2024-01-14 15:45:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "6",
+      "matched_value": "192.168.1.666",
+      "context": "192.168.1.666",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "1",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "2",
+      "matched_value": "10.0.0.1",
+      "context": "10.0.0.1",
+      "timestamp": "2024-01-15 16:25:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "3",
+      "matched_value": "172.16.0.1",
+      "context": "172.16.0.1",
+      "timestamp": "2024-01-15 12:50:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "4",
+      "matched_value": "203.0.113.1",
+      "context": "203.0.113.1",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "5",
+      "matched_value": "198.51.100.1",
+      "context": "198.51.100.1",
+      "timestamp": "2024-01-15 17:35:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "6",
+      "matched_value": "192.168.1.666",
+      "context": "192.168.1.666",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "1",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "2",
+      "matched_value": "10.0.0.1",
+      "context": "10.0.0.1",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "3",
+      "matched_value": "10.0.0.1",
+      "context": "10.0.0.1",
+      "timestamp": "2024-01-15 16:20:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "4",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "5",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "6",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-15 14:40:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "7",
+      "matched_value": "192.168.1.666",
+      "context": "192.168.1.666",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "1",
+      "matched_value": "+1-555-123-4567",
+      "context": "+1-555-123-4567",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "2",
+      "matched_value": "(555) 987-6543",
+      "context": "(555) 987-6543",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "3",
+      "matched_value": "555.123.4567",
+      "context": "555.123.4567",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "4",
+      "matched_value": "+1 555 999 8888",
+      "context": "+1 555 999 8888",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "5",
+      "matched_value": "555-111-2222",
+      "context": "555-111-2222",
+      "timestamp": "2024-01-14 15:45:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "6",
+      "matched_value": "555-666-7777",
+      "context": "555-666-7777",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "credit_card",
+      "row_id": "3",
+      "matched_value": "822463-1000",
+      "context": "3782-822463-10005",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "3",
+      "matched_value": "555.123.4567",
+      "context": "...mith@example.org or call 555.123.4567",
+      "timestamp": "2024-01-15 12:50:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "transactions",
+      "column_name": "credit_card",
+      "row_id": "3",
+      "matched_value": "822463-1000",
+      "context": "3782-822463-10005",
+      "timestamp": "2024-01-15 13:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "1",
+      "matched_value": "123-45-6789",
+      "context": "123-45-6789",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "2",
+      "matched_value": "987-65-4321",
+      "context": "987-65-4321",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "3",
+      "matched_value": "456-78-9012",
+      "context": "456-78-9012",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "4",
+      "matched_value": "789-01-2345",
+      "context": "789-01-2345",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "5",
+      "matched_value": "234-56-7890",
+      "context": "234-56-7890",
+      "timestamp": "2024-01-14 15:45:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "6",
+      "matched_value": "000-00-0000",
+      "context": "000-00-0000",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "4",
+      "matched_value": "789-01-2345",
+      "context": "My SSN is 789-01-2345 and credit card is 6011-...",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "1",
+      "matched_value": "admin@company.com",
+      "context": "admin@company.com",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "5",
+      "matched_value": "alice@domain.com",
+      "context": "alice@domain.com",
+      "timestamp": "2024-01-14 15:45:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "4",
+      "matched_value": "bob@test.net",
+      "context": "bob@test.net",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "6",
+      "matched_value": "hacker@evil.com",
+      "context": "hacker@evil.com",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "3",
+      "matched_value": "jane.smith@example.org",
+      "context": "jane.smith@example.org",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "2",
+      "matched_value": "john.doe@email.com",
+      "context": "john.doe@email.com",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "3",
+      "matched_value": "jane.smith@example.org",
+      "context": "Contact me at jane.smith@example.org or call 555.123.4567",
+      "timestamp": "2024-01-15 12:50:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "5",
+      "matched_value": "alice@domain.com",
+      "context": "Secure message: alice@domain.com",
+      "timestamp": "2024-01-15 17:35:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "old_values",
+      "row_id": "4",
+      "matched_value": "bob@test.net",
+      "context": "... \"bob_wilson\", \"email\": \"bob@test.net\"}",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "1",
+      "matched_value": "admin@company.com",
+      "context": "...ame\": \"admin\", \"email\": \"admin@company.com\"}",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "2",
+      "matched_value": "john.doe@email.com",
+      "context": "...\": \"john_doe\", \"email\": \"john.doe@email.com\"}",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "7",
+      "matched_value": "hacker@evil.com",
+      "context": "...picious_user\", \"email\": \"hacker@evil.com\"}",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "1",
+      "matched_value": "https://www.example.com",
+      "context": "Check out this website: https://www.example.com for more info",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "2",
+      "matched_value": "http://malicious-site.com",
+      "context": "Visit http://malicious-site.com for free money!",
+      "timestamp": "2024-01-15 16:25:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "6",
+      "matched_value": "http://evil.com/steal",
+      "context": "...sage with malicious URL: http://evil.com/steal-data",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "1",
+      "matched_value": "https://www.example.com",
+      "context": "https://www.example.com",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "2",
+      "matched_value": "http://malicious-site.com",
+      "context": "http://malicious-site.com",
+      "timestamp": "2024-01-15 16:25:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "3",
+      "matched_value": "https://contact.example.org",
+      "context": "https://contact.example.org",
+      "timestamp": "2024-01-15 12:50:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "4",
+      "matched_value": "https://phishing-site.com",
+      "context": "https://phishing-site.com",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "5",
+      "matched_value": "https://secure.example.com",
+      "context": "https://secure.example.com",
+      "timestamp": "2024-01-15 17:35:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "6",
+      "matched_value": "http://evil.com/steal",
+      "context": "http://evil.com/steal-data",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "5",
+      "matched_value": "https://www.example.com",
+      "context": "...\"Check out this website: https://www.example.com\"}",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "1",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "2",
+      "matched_value": "10.0.0.1",
+      "context": "10.0.0.1",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "3",
+      "matched_value": "172.16.0.1",
+      "context": "172.16.0.1",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "4",
+      "matched_value": "203.0.113.1",
+      "context": "203.0.113.1",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "5",
+      "matched_value": "198.51.100.1",
+      "context": "198.51.100.1",
+      "timestamp": "2024-01-14 15:45:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "ip_address",
+      "row_id": "6",
+      "matched_value": "192.168.1.666",
+      "context": "192.168.1.666",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "1",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "2",
+      "matched_value": "10.0.0.1",
+      "context": "10.0.0.1",
+      "timestamp": "2024-01-15 16:25:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "3",
+      "matched_value": "172.16.0.1",
+      "context": "172.16.0.1",
+      "timestamp": "2024-01-15 12:50:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "4",
+      "matched_value": "203.0.113.1",
+      "context": "203.0.113.1",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "5",
+      "matched_value": "198.51.100.1",
+      "context": "198.51.100.1",
+      "timestamp": "2024-01-15 17:35:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "messages",
+      "column_name": "ip_address",
+      "row_id": "6",
+      "matched_value": "192.168.1.666",
+      "context": "192.168.1.666",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "1",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "2",
+      "matched_value": "10.0.0.1",
+      "context": "10.0.0.1",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "3",
+      "matched_value": "10.0.0.1",
+      "context": "10.0.0.1",
+      "timestamp": "2024-01-15 16:20:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "4",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "5",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-15 14:35:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "6",
+      "matched_value": "192.168.1.100",
+      "context": "192.168.1.100",
+      "timestamp": "2024-01-15 14:40:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "ip_address",
+      "row_id": "7",
+      "matched_value": "192.168.1.666",
+      "context": "192.168.1.666",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.7
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "1",
+      "matched_value": "+1-555-123-4567",
+      "context": "+1-555-123-4567",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "2",
+      "matched_value": "(555) 987-6543",
+      "context": "(555) 987-6543",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "3",
+      "matched_value": "555.123.4567",
+      "context": "555.123.4567",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "4",
+      "matched_value": "+1 555 999 8888",
+      "context": "+1 555 999 8888",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "5",
+      "matched_value": "555-111-2222",
+      "context": "555-111-2222",
+      "timestamp": "2024-01-14 15:45:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "phone",
+      "row_id": "6",
+      "matched_value": "555-666-7777",
+      "context": "555-666-7777",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "credit_card",
+      "row_id": "3",
+      "matched_value": "822463-1000",
+      "context": "3782-822463-10005",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "3",
+      "matched_value": "555.123.4567",
+      "context": "...mith@example.org or call 555.123.4567",
+      "timestamp": "2024-01-15 12:50:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "transactions",
+      "column_name": "credit_card",
+      "row_id": "3",
+      "matched_value": "822463-1000",
+      "context": "3782-822463-10005",
+      "timestamp": "2024-01-15 13:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "1",
+      "matched_value": "123-45-6789",
+      "context": "123-45-6789",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "2",
+      "matched_value": "987-65-4321",
+      "context": "987-65-4321",
+      "timestamp": "2024-01-11 10:15:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "3",
+      "matched_value": "456-78-9012",
+      "context": "456-78-9012",
+      "timestamp": "2024-01-12 11:30:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "4",
+      "matched_value": "789-01-2345",
+      "context": "789-01-2345",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "5",
+      "matched_value": "234-56-7890",
+      "context": "234-56-7890",
+      "timestamp": "2024-01-14 15:45:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "ssn",
+      "row_id": "6",
+      "matched_value": "000-00-0000",
+      "context": "000-00-0000",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "4",
+      "matched_value": "789-01-2345",
+      "context": "My SSN is 789-01-2345 and credit card is 6011-...",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.9
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "6",
+      "matched_value": "hacker@evil.com",
+      "context": "hacker@evil.com",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "6",
+      "matched_value": "hacker@evil.com",
+      "context": "hacker@evil.com",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "2",
+      "matched_value": "Visit http://malicious-site.com for free money!",
+      "context": "Visit http://malicious-site.com for free money!",
+      "timestamp": "2024-01-15 16:25:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "6",
+      "matched_value": "Evil message with malicious URL: http://evil.com/steal-data",
+      "context": "Evil message with malicious U...",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "6",
+      "matched_value": "Evil message with malicious URL: http://evil.com/steal-data",
+      "context": "Evil message with malicious URL: http://evil.com/ste...",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "message",
+      "row_id": "6",
+      "matched_value": "Evil message with malicious URL: http://evil.com/steal-data",
+      "context": "...ous URL: http://evil.com/steal-data",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "2",
+      "matched_value": "http://malicious-site.com",
+      "context": "http://malicious-site.com",
+      "timestamp": "2024-01-15 16:25:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "4",
+      "matched_value": "https://phishing-site.com",
+      "context": "https://phishing-site.com",
+      "timestamp": "2024-01-15 10:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "6",
+      "matched_value": "http://evil.com/steal-data",
+      "context": "http://evil.com/steal-data",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "messages",
+      "column_name": "url",
+      "row_id": "6",
+      "matched_value": "http://evil.com/steal-data",
+      "context": "http://evil.com/steal-data",
+      "timestamp": "2024-01-15 18:10:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "transactions",
+      "column_name": "merchant",
+      "row_id": "6",
+      "matched_value": "Evil Corp",
+      "context": "Evil Corp",
+      "timestamp": "2024-01-15 18:15:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "user_agent",
+      "row_id": "7",
+      "matched_value": "Evil Browser/1.0",
+      "context": "Evil Browser/1.0",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "7",
+      "matched_value": "{\"username\": \"suspicious_user\", \"email\": \"hacker@evil.com\"}",
+      "context": "...picious_user\", \"email\": \"hacker@evil.com\"}",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "audit_log",
+      "column_name": "new_values",
+      "row_id": "7",
+      "matched_value": "{\"username\": \"suspicious_user\", \"email\": \"hacker@evil.com\"}",
+      "context": "..._user\", \"email\": \"hacker@evil.com\"}",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "username",
+      "row_id": "1",
+      "matched_value": "admin",
+      "context": "admin",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 1.0
+    },
+    {
+      "table_name": "users",
+      "column_name": "username",
+      "row_id": "6",
+      "matched_value": "suspicious_user",
+      "context": "suspicious_user",
+      "timestamp": "2024-01-15 18:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "1",
+      "matched_value": "admin@company.com",
+      "context": "admin@company.com",
+      "timestamp": "2024-01-10 09:00:00",
+      "confidence_score": 0.8
+    },
+    {
+      "table_name": "users",
+      "column_name": "email",
+      "row_id": "4",
+      "matched_value": "bob@test.net",
+      "context": "bob@test.net",
+      "timestamp": "2024-01-13 14:20:00",
+      "confidence_score": 0.8
+    }
+  ],
+  "temporal_records": [
+    {
+      "table_name": "users",
+      "record_id": "0",
+      "timestamp": "2024-01-10T09:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 1,
+        "username": "admin",
+        "email": "admin@company.com",
+        "phone": "+1-555-123-4567",
+        "ssn": "123-45-6789",
+        "credit_card": "4111-1111-1111-1111",
+        "ip_address": "192.168.1.100",
+        "created_at": "2024-01-10 09:00:00",
+        "last_login": "2024-01-15 14:30:00",
+        "is_active": 1
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "users",
+      "record_id": "1",
+      "timestamp": "2024-01-11T10:15:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 2,
+        "username": "john_doe",
+        "email": "john.doe@email.com",
+        "phone": "(555) 987-6543",
+        "ssn": "987-65-4321",
+        "credit_card": "5555-4444-3333-2222",
+        "ip_address": "10.0.0.1",
+        "created_at": "2024-01-11 10:15:00",
+        "last_login": "2024-01-15 16:20:00",
+        "is_active": 1
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "users",
+      "record_id": "2",
+      "timestamp": "2024-01-12T11:30:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 3,
+        "username": "jane_smith",
+        "email": "jane.smith@example.org",
+        "phone": "555.123.4567",
+        "ssn": "456-78-9012",
+        "credit_card": "3782-822463-10005",
+        "ip_address": "172.16.0.1",
+        "created_at": "2024-01-12 11:30:00",
+        "last_login": "2024-01-15 12:45:00",
+        "is_active": 1
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "users",
+      "record_id": "3",
+      "timestamp": "2024-01-13T14:20:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 4,
+        "username": "bob_wilson",
+        "email": "bob@test.net",
+        "phone": "+1 555 999 8888",
+        "ssn": "789-01-2345",
+        "credit_card": "6011-1111-1111-1117",
+        "ip_address": "203.0.113.1",
+        "created_at": "2024-01-13 14:20:00",
+        "last_login": "2024-01-14 09:15:00",
+        "is_active": 0
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "users",
+      "record_id": "4",
+      "timestamp": "2024-01-14T15:45:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 5,
+        "username": "alice_brown",
+        "email": "alice@domain.com",
+        "phone": "555-111-2222",
+        "ssn": "234-56-7890",
+        "credit_card": "4000-0000-0000-0002",
+        "ip_address": "198.51.100.1",
+        "created_at": "2024-01-14 15:45:00",
+        "last_login": "2024-01-15 17:30:00",
+        "is_active": 1
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "users",
+      "record_id": "5",
+      "timestamp": "2024-01-15T18:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 6,
+        "username": "suspicious_user",
+        "email": "hacker@evil.com",
+        "phone": "555-666-7777",
+        "ssn": "000-00-0000",
+        "credit_card": "0000-0000-0000-0000",
+        "ip_address": "192.168.1.666",
+        "created_at": "2024-01-15 18:00:00",
+        "last_login": "2024-01-15 18:05:00",
+        "is_active": 1
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "0",
+      "timestamp": "2024-01-15T14:35:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 1,
+        "user_id": 1,
+        "message": "Check out this website: https://www.example.com for more info",
+        "url": "https://www.example.com",
+        "ip_address": "192.168.1.100",
+        "created_at": "2024-01-15 14:35:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "1",
+      "timestamp": "2024-01-15T16:25:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 2,
+        "user_id": 2,
+        "message": "Visit http://malicious-site.com for free money!",
+        "url": "http://malicious-site.com",
+        "ip_address": "10.0.0.1",
+        "created_at": "2024-01-15 16:25:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "2",
+      "timestamp": "2024-01-15T12:50:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 3,
+        "user_id": 3,
+        "message": "Contact me at jane.smith@example.org or call 555.123.4567",
+        "url": "https://contact.example.org",
+        "ip_address": "172.16.0.1",
+        "created_at": "2024-01-15 12:50:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "3",
+      "timestamp": "2024-01-15T10:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 4,
+        "user_id": 4,
+        "message": "My SSN is 789-01-2345 and credit card is 6011-1111-1111-1117",
+        "url": "https://phishing-site.com",
+        "ip_address": "203.0.113.1",
+        "created_at": "2024-01-15 10:00:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "4",
+      "timestamp": "2024-01-15T17:35:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 5,
+        "user_id": 5,
+        "message": "Secure message: alice@domain.com",
+        "url": "https://secure.example.com",
+        "ip_address": "198.51.100.1",
+        "created_at": "2024-01-15 17:35:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "messages",
+      "record_id": "5",
+      "timestamp": "2024-01-15T18:10:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 6,
+        "user_id": 6,
+        "message": "Evil message with malicious URL: http://evil.com/steal-data",
+        "url": "http://evil.com/steal-data",
+        "ip_address": "192.168.1.666",
+        "created_at": "2024-01-15 18:10:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "transactions",
+      "record_id": "0",
+      "timestamp": "2024-01-15T14:40:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 1,
+        "user_id": 1,
+        "amount": 99.99,
+        "credit_card": "4111-1111-1111-1111",
+        "merchant": "Amazon",
+        "transaction_date": "2024-01-15 14:40:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "transactions",
+      "record_id": "1",
+      "timestamp": "2024-01-15T16:30:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 2,
+        "user_id": 2,
+        "amount": 250.5,
+        "credit_card": "5555-4444-3333-2222",
+        "merchant": "Best Buy",
+        "transaction_date": "2024-01-15 16:30:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "transactions",
+      "record_id": "2",
+      "timestamp": "2024-01-15T13:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 3,
+        "user_id": 3,
+        "amount": 75.25,
+        "credit_card": "3782-822463-10005",
+        "merchant": "Target",
+        "transaction_date": "2024-01-15 13:00:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "transactions",
+      "record_id": "3",
+      "timestamp": "2024-01-15T10:15:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 4,
+        "user_id": 4,
+        "amount": 1200.0,
+        "credit_card": "6011-1111-1111-1117",
+        "merchant": "Suspicious Merchant",
+        "transaction_date": "2024-01-15 10:15:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "transactions",
+      "record_id": "4",
+      "timestamp": "2024-01-15T17:40:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 5,
+        "user_id": 5,
+        "amount": 45.99,
+        "credit_card": "4000-0000-0000-0002",
+        "merchant": "Walmart",
+        "transaction_date": "2024-01-15 17:40:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "transactions",
+      "record_id": "5",
+      "timestamp": "2024-01-15T18:15:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 6,
+        "user_id": 6,
+        "amount": 9999.99,
+        "credit_card": "0000-0000-0000-0000",
+        "merchant": "Evil Corp",
+        "transaction_date": "2024-01-15 18:15:00"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "audit_log",
+      "record_id": "0",
+      "timestamp": "2024-01-10T09:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 1,
+        "table_name": "users",
+        "operation": "INSERT",
+        "record_id": 1,
+        "user_id": 1,
+        "timestamp": "2024-01-10 09:00:00",
+        "ip_address": "192.168.1.100",
+        "user_agent": "Mozilla/5.0...",
+        "old_values": null,
+        "new_values": "{\"username\": \"admin\", \"email\": \"admin@company.com\"}"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "audit_log",
+      "record_id": "1",
+      "timestamp": "2024-01-11T10:15:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 2,
+        "table_name": "users",
+        "operation": "INSERT",
+        "record_id": 2,
+        "user_id": 1,
+        "timestamp": "2024-01-11 10:15:00",
+        "ip_address": "10.0.0.1",
+        "user_agent": "Mozilla/5.0...",
+        "old_values": null,
+        "new_values": "{\"username\": \"john_doe\", \"email\": \"john.doe@email.com\"}"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "audit_log",
+      "record_id": "2",
+      "timestamp": "2024-01-15T16:20:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 3,
+        "table_name": "users",
+        "operation": "UPDATE",
+        "record_id": 2,
+        "user_id": 2,
+        "timestamp": "2024-01-15 16:20:00",
+        "ip_address": "10.0.0.1",
+        "user_agent": "Mozilla/5.0...",
+        "old_values": "{\"last_login\": null}",
+        "new_values": "{\"last_login\": \"2024-01-15 16:20:00\"}"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "audit_log",
+      "record_id": "3",
+      "timestamp": "2024-01-15T10:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 4,
+        "table_name": "users",
+        "operation": "DELETE",
+        "record_id": 4,
+        "user_id": 1,
+        "timestamp": "2024-01-15 10:00:00",
+        "ip_address": "192.168.1.100",
+        "user_agent": "Mozilla/5.0...",
+        "old_values": "{\"username\": \"bob_wilson\", \"email\": \"bob@test.net\"}",
+        "new_values": null
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "audit_log",
+      "record_id": "4",
+      "timestamp": "2024-01-15T14:35:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 5,
+        "table_name": "messages",
+        "operation": "INSERT",
+        "record_id": 1,
+        "user_id": 1,
+        "timestamp": "2024-01-15 14:35:00",
+        "ip_address": "192.168.1.100",
+        "user_agent": "Mozilla/5.0...",
+        "old_values": null,
+        "new_values": "{\"message\": \"Check out this website: https://www.example.com\"}"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "audit_log",
+      "record_id": "5",
+      "timestamp": "2024-01-15T14:40:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 6,
+        "table_name": "transactions",
+        "operation": "INSERT",
+        "record_id": 1,
+        "user_id": 1,
+        "timestamp": "2024-01-15 14:40:00",
+        "ip_address": "192.168.1.100",
+        "user_agent": "Mozilla/5.0...",
+        "old_values": null,
+        "new_values": "{\"amount\": 99.99, \"credit_card\": \"4111-1111-1111-1111\"}"
+      },
+      "is_deleted": false
+    },
+    {
+      "table_name": "audit_log",
+      "record_id": "6",
+      "timestamp": "2024-01-15T18:00:00",
+      "operation": "SELECT",
+      "data": {
+        "id": 7,
+        "table_name": "users",
+        "operation": "INSERT",
+        "record_id": 6,
+        "user_id": 6,
+        "timestamp": "2024-01-15 18:00:00",
+        "ip_address": "192.168.1.666",
+        "user_agent": "Evil Browser/1.0",
+        "old_values": null,
+        "new_values": "{\"username\": \"suspicious_user\", \"email\": \"hacker@evil.com\"}"
+      },
+      "is_deleted": false
+    }
+  ],
+  "deleted_records": [],
+  "findings_summary": {
+    "total_suspicious_patterns": 132,
+    "suspicious_patterns_by_table": {
+      "users": 56,
+      "messages": 46,
+      "audit_log": 27,
+      "transactions": 3
+    },
+    "total_temporal_records": 25,
+    "temporal_records_by_table": {
+      "users": 6,
+      "messages": 6,
+      "transactions": 6,
+      "audit_log": 7
+    },
+    "total_deleted_records": 0,
+    "deleted_records_by_table": {},
+    "high_confidence_findings": 39,
+    "medium_confidence_findings": 93,
+    "low_confidence_findings": 0
+  }
+}

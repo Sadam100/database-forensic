@@ -1,0 +1,68 @@
+{
+  "report_metadata": {
+    "generated_at": "2025-10-18T22:25:55.777748",
+    "report_version": "1.0",
+    "tool_version": "1.0"
+  },
+  "investigator_info": {
+    "name": "Detective Smith",
+    "organization": "Forensic Analysis Unit",
+    "case_number": "CASE-2024-001",
+    "analysis_date": "2025-10-18 22:25:55.776869",
+    "contact_email": null,
+    "contact_phone": null
+  },
+  "chain_of_custody": {
+    "evidence_id": "EVIDENCE-001",
+    "description": "Database file: enhanced_forensic_reports\\detailed_forensic_report_20251018_222520.json",
+    "location_found": "Digital evidence",
+    "collected_by": "Detective Smith",
+    "collection_date": "2025-10-18 22:25:55.776874",
+    "collection_method": "Digital forensics tool",
+    "storage_location": "Secure digital storage",
+    "custody_notes": null
+  },
+  "database_metadata": {
+    "db_type": "SQLite",
+    "file_size": 55462,
+    "creation_time": "2025-10-18T22:25:20.060566",
+    "modification_time": "2025-10-18T22:25:20.065832",
+    "checksum_md5": "cb42e61a8338362ecb1b8a1f29db139a",
+    "checksum_sha256": "0780ed60f43fb61214fd42344b0f332ec4e1d7535460d47f132f1cdfaaba2bb3",
+    "table_count": 0,
+    "record_count": 0,
+    "schema_info": {
+      "version": null,
+      "page_size": null,
+      "page_count": null,
+      "freelist_count": null,
+      "schema_cookie": null,
+      "schema_format": null,
+      "tables": []
+    }
+  },
+  "analysis_summary": {
+    "total_tables": 0,
+    "total_records": 0,
+    "temporal_records_found": 0,
+    "deleted_records_found": 0,
+    "suspicious_patterns_found": 0,
+    "search_results_count": 0,
+    "analysis_duration": 0.0,
+    "file_integrity_verified": true
+  },
+  "search_results": [],
+  "temporal_records": [],
+  "deleted_records": [],
+  "findings_summary": {
+    "total_suspicious_patterns": 0,
+    "suspicious_patterns_by_table": {},
+    "total_temporal_records": 0,
+    "temporal_records_by_table": {},
+    "total_deleted_records": 0,
+    "deleted_records_by_table": {},
+    "high_confidence_findings": 0,
+    "medium_confidence_findings": 0,
+    "low_confidence_findings": 0
+  }
+}

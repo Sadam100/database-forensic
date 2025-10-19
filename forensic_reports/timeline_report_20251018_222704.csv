@@ -1,0 +1,13 @@
+DATABASE FORENSIC TIMELINE REPORT
+
+Investigator,Detective Smith
+Case Number,CASE-2024-001
+Generated,2025-10-18 22:27:04
+
+Timestamp,Activity Count,Table,Operation,Record ID,Is Deleted,Data Preview
+2024-01-15 10:00,1,users,SELECT,0,False,"{'id': 1, 'username': 'admin', 'email': 'admin@company.com', 'phone': '555-123-4567', 'created_at': "
+2024-01-15 10:30,1,messages,SELECT,0,False,"{'id': 1, 'user_id': 1, 'message': 'Check out https://www.example.com for more info', 'url': 'https:"
+2024-01-15 11:00,1,users,SELECT,1,False,"{'id': 2, 'username': 'john', 'email': 'john@example.com', 'phone': '555-987-6543', 'created_at': '2"
+2024-01-15 11:30,1,messages,SELECT,1,False,"{'id': 2, 'user_id': 2, 'message': 'Contact me at john@example.com or call 555-987-6543', 'url': 'ht"
+2024-01-15 12:00,1,users,SELECT,2,False,"{'id': 3, 'username': 'jane', 'email': 'jane@test.org', 'phone': '555-456-7890', 'created_at': '2024"
+2024-01-15 12:30,1,messages,SELECT,2,False,"{'id': 3, 'user_id': 3, 'message': 'Visit http://test.org for details', 'url': 'http://test.org', 'c"

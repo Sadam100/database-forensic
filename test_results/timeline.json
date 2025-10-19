@@ -1,0 +1,227 @@
+[
+  {
+    "timestamp": "2024-01-15 10:30",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "users",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'username': 'john_doe', 'email': 'john@example.com', 'created_at': '2024-01-15 10:30:00', ..."
+      },
+      {
+        "table": "audit_log",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'table_name': 'users', 'operation': 'INSERT', 'record_id': 1, 'timestamp': '2024-01-15 10:..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 10:35",
+    "activity_count": 3,
+    "activities": [
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'user_id': 1, 'title': 'Welcome to our platform!', 'content': 'This is my first post on th..."
+      },
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'user_id': 1, 'title': 'Welcome to our platform!', 'content': 'This is my first post on th..."
+      },
+      {
+        "table": "audit_log",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'table_name': 'posts', 'operation': 'INSERT', 'record_id': 1, 'timestamp': '2024-01-15 10:..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 11:00",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'user_id': 1, 'title': 'Update on project status', 'content': 'The project is progressing ..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 11:15",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "users",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'username': 'jane_smith', 'email': 'jane@example.com', 'created_at': '2024-01-15 11:15:00'..."
+      },
+      {
+        "table": "audit_log",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'table_name': 'users', 'operation': 'INSERT', 'record_id': 2, 'timestamp': '2024-01-15 11:..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 11:20",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'user_id': 2, 'title': 'New feature announcement', 'content': 'We are excited to announce...."
+      },
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'user_id': 2, 'title': 'New feature announcement', 'content': 'We are excited to announce...."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 11:30",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'user_id': 1, 'title': 'Update on project status', 'content': 'The project is progressing ..."
+      },
+      {
+        "table": "audit_log",
+        "operation": "SELECT",
+        "record_id": "4",
+        "is_deleted": false,
+        "data_preview": "{'id': 5, 'table_name': 'posts', 'operation': 'UPDATE', 'record_id': 1, 'timestamp': '2024-01-15 11:..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 12:00",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "users",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'username': 'bob_wilson', 'email': 'bob@example.com', 'created_at': '2024-01-15 12:00:00',..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 12:05",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'user_id': 3, 'title': 'Technical discussion', 'content': 'Let me share some technical ins..."
+      },
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'user_id': 3, 'title': 'Technical discussion', 'content': 'Let me share some technical ins..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 13:45",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "users",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'username': 'alice_brown', 'email': 'alice@example.com', 'created_at': '2024-01-15 13:45:0..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 13:50",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "4",
+        "is_deleted": false,
+        "data_preview": "{'id': 5, 'user_id': 4, 'title': 'Community guidelines', 'content': 'Please follow these guidelines...."
+      },
+      {
+        "table": "posts",
+        "operation": "SELECT",
+        "record_id": "4",
+        "is_deleted": false,
+        "data_preview": "{'id': 5, 'user_id': 4, 'title': 'Community guidelines', 'content': 'Please follow these guidelines...."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 14:20",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "audit_log",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'table_name': 'users', 'operation': 'UPDATE', 'record_id': 1, 'timestamp': '2024-01-15 14:..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 14:30",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "users",
+        "operation": "SELECT",
+        "record_id": "4",
+        "is_deleted": false,
+        "data_preview": "{'id': 5, 'username': 'charlie_davis', 'email': 'charlie@example.com', 'created_at': '2024-01-15 14:..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 15:00",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "audit_log",
+        "operation": "SELECT",
+        "record_id": "5",
+        "is_deleted": false,
+        "data_preview": "{'id': 6, 'table_name': 'users', 'operation': 'DELETE', 'record_id': 3, 'timestamp': '2024-01-15 15:..."
+      }
+    ]
+  }
+]

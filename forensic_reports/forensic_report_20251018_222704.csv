@@ -1,0 +1,59 @@
+DATABASE FORENSIC ANALYSIS REPORT
+
+Investigator Information
+Name,Detective Smith
+Organization,Forensic Analysis Unit
+Case Number,CASE-2024-001
+Analysis Date,2025-10-18 22:27:04
+
+Chain of Custody
+Evidence ID,EVIDENCE-001
+Description,Database file: test_database.db
+Location Found,Digital evidence
+Collected By,Detective Smith
+Collection Date,2025-10-18 22:27:04
+Collection Method,Digital forensics tool
+Storage Location,Secure digital storage
+
+Database Metadata
+Database Type,SQLite
+File Size (bytes),12288
+Creation Time,2025-10-18T22:26:34.728805
+Modification Time,2025-10-18T22:26:34.745221
+MD5 Checksum,97a1a25a3e890768cd5603c6e7c3401b
+SHA256 Checksum,9ef6d207eeb97786364b12252f1212bdf1f1ca107f35861c43781998948491c8
+Table Count,2
+Record Count,6
+
+Analysis Summary
+Total Tables,2
+Total Records,6
+Temporal Records Found,6
+Deleted Records Found,0
+Suspicious Patterns Found,20
+Search Results Count,20
+Analysis Duration (seconds),0.00
+File Integrity Verified,Yes
+
+Search Results
+Table Name,Column Name,Row ID,Matched Value,Context,Timestamp,Confidence Score
+users,username,1,admin,admin,2024-01-15 10:00:00,1.00
+users,email,1,admin@company.com,admin@company.com,2024-01-15 10:00:00,0.80
+users,email,2,john@example.com,john@example.com,2024-01-15 11:00:00,0.80
+messages,message,1,Check out https://www.example.com for more info,Check out https://www.example.com for more info,2024-01-15 10:30:00,0.80
+messages,message,2,Contact me at john@example.com or call 555-987-6543,Contact me at john@example.com or call 555-987-6543,2024-01-15 11:30:00,0.80
+messages,url,1,https://www.example.com,https://www.example.com,2024-01-15 10:30:00,0.80
+messages,url,2,https://contact.example.com,https://contact.example.com,2024-01-15 11:30:00,0.80
+users,email,1,admin@company.com,admin@company.com,2024-01-15 10:00:00,0.90
+users,email,2,john@example.com,john@example.com,2024-01-15 11:00:00,0.90
+users,email,3,jane@test.org,jane@test.org,2024-01-15 12:00:00,0.90
+messages,message,2,john@example.com,Contact me at john@example.com or call 555-987-6543,2024-01-15 11:30:00,0.90
+messages,message,1,https://www.example.com,Check out https://www.example.com for more info,2024-01-15 10:30:00,0.80
+messages,message,3,http://test.org,Visit http://test.org for details,2024-01-15 12:30:00,0.80
+messages,url,1,https://www.example.com,https://www.example.com,2024-01-15 10:30:00,0.80
+messages,url,2,https://contact.example.com,https://contact.example.com,2024-01-15 11:30:00,0.80
+messages,url,3,http://test.org,http://test.org,2024-01-15 12:30:00,0.80
+users,phone,1,555-123-4567,555-123-4567,2024-01-15 10:00:00,0.80
+users,phone,2,555-987-6543,555-987-6543,2024-01-15 11:00:00,0.80
+users,phone,3,555-456-7890,555-456-7890,2024-01-15 12:00:00,0.80
+messages,message,2,555-987-6543,...john@example.com or call 555-987-6543,2024-01-15 11:30:00,0.80

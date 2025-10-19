@@ -1,0 +1,280 @@
+[
+  {
+    "timestamp": "2024-01-10 09:00",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'username': 'admin', 'email': 'admin@company.com', 'password_hash': 'hash123', 'created_at..."
+      },
+      {
+        "table": "audit_trail",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'table_name': 'user_accounts', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'times..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-11 10:15",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'username': 'john_doe', 'email': 'john@company.com', 'password_hash': 'hash456', 'created_..."
+      },
+      {
+        "table": "audit_trail",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'table_name': 'user_accounts', 'operation': 'INSERT', 'record_id': 2, 'user_id': 1, 'times..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-12 11:30",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'username': 'jane_smith', 'email': 'jane@company.com', 'password_hash': 'hash789', 'create..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-13 14:20",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'username': 'bob_wilson', 'email': 'bob@company.com', 'password_hash': 'hash101', 'created..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-14 09:15",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'username': 'bob_wilson', 'email': 'bob@company.com', 'password_hash': 'hash101', 'created..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-14 15:45",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "4",
+        "is_deleted": false,
+        "data_preview": "{'id': 5, 'username': 'alice_brown', 'email': 'alice@company.com', 'password_hash': 'hash202', 'crea..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 10:00",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "audit_trail",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'table_name': 'user_accounts', 'operation': 'DELETE', 'record_id': 4, 'user_id': 1, 'times..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 12:45",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'username': 'jane_smith', 'email': 'jane@company.com', 'password_hash': 'hash789', 'create..."
+      },
+      {
+        "table": "user_sessions",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'user_id': 3, 'session_token': 'sess_ghi789', 'created_at': '2024-01-15 12:45:00', 'expire..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 12:50",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "file_uploads",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'user_id': 3, 'filename': 'spreadsheet.xlsx', 'file_path': '/uploads/docs/spreadsheet.xlsx..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 14:30",
+    "activity_count": 3,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'username': 'admin', 'email': 'admin@company.com', 'password_hash': 'hash123', 'created_at..."
+      },
+      {
+        "table": "user_sessions",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'user_id': 1, 'session_token': 'sess_abc123', 'created_at': '2024-01-15 14:30:00', 'expire..."
+      },
+      {
+        "table": "audit_trail",
+        "operation": "SELECT",
+        "record_id": "6",
+        "is_deleted": false,
+        "data_preview": "{'id': 7, 'table_name': 'user_sessions', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'times..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 14:35",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "file_uploads",
+        "operation": "SELECT",
+        "record_id": "0",
+        "is_deleted": false,
+        "data_preview": "{'id': 1, 'user_id': 1, 'filename': 'document.pdf', 'file_path': '/uploads/docs/document.pdf', 'file..."
+      },
+      {
+        "table": "audit_trail",
+        "operation": "SELECT",
+        "record_id": "4",
+        "is_deleted": false,
+        "data_preview": "{'id': 5, 'table_name': 'file_uploads', 'operation': 'INSERT', 'record_id': 1, 'user_id': 1, 'timest..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 16:20",
+    "activity_count": 3,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'username': 'john_doe', 'email': 'john@company.com', 'password_hash': 'hash456', 'created_..."
+      },
+      {
+        "table": "user_sessions",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'user_id': 2, 'session_token': 'sess_def456', 'created_at': '2024-01-15 16:20:00', 'expire..."
+      },
+      {
+        "table": "audit_trail",
+        "operation": "SELECT",
+        "record_id": "2",
+        "is_deleted": false,
+        "data_preview": "{'id': 3, 'table_name': 'user_accounts', 'operation': 'UPDATE', 'record_id': 2, 'user_id': 2, 'times..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 16:25",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "file_uploads",
+        "operation": "SELECT",
+        "record_id": "1",
+        "is_deleted": false,
+        "data_preview": "{'id': 2, 'user_id': 2, 'filename': 'image.jpg', 'file_path': '/uploads/images/image.jpg', 'file_siz..."
+      },
+      {
+        "table": "audit_trail",
+        "operation": "SELECT",
+        "record_id": "5",
+        "is_deleted": false,
+        "data_preview": "{'id': 6, 'table_name': 'file_uploads', 'operation': 'INSERT', 'record_id': 2, 'user_id': 2, 'timest..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 16:45",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "audit_trail",
+        "operation": "SELECT",
+        "record_id": "7",
+        "is_deleted": false,
+        "data_preview": "{'id': 8, 'table_name': 'user_sessions', 'operation': 'UPDATE', 'record_id': 1, 'user_id': 1, 'times..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 17:30",
+    "activity_count": 2,
+    "activities": [
+      {
+        "table": "user_accounts",
+        "operation": "SELECT",
+        "record_id": "4",
+        "is_deleted": false,
+        "data_preview": "{'id': 5, 'username': 'alice_brown', 'email': 'alice@company.com', 'password_hash': 'hash202', 'crea..."
+      },
+      {
+        "table": "user_sessions",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'user_id': 5, 'session_token': 'sess_jkl012', 'created_at': '2024-01-15 17:30:00', 'expire..."
+      }
+    ]
+  },
+  {
+    "timestamp": "2024-01-15 17:35",
+    "activity_count": 1,
+    "activities": [
+      {
+        "table": "file_uploads",
+        "operation": "SELECT",
+        "record_id": "3",
+        "is_deleted": false,
+        "data_preview": "{'id': 4, 'user_id': 5, 'filename': 'presentation.pptx', 'file_path': '/uploads/docs/presentation.pp..."
+      }
+    ]
+  }
+]

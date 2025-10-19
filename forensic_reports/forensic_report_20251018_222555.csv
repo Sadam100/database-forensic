@@ -1,0 +1,39 @@
+DATABASE FORENSIC ANALYSIS REPORT
+
+Investigator Information
+Name,Detective Smith
+Organization,Forensic Analysis Unit
+Case Number,CASE-2024-001
+Analysis Date,2025-10-18 22:25:55
+
+Chain of Custody
+Evidence ID,EVIDENCE-001
+Description,Database file: enhanced_forensic_reports\detailed_forensic_report_20251018_222520.json
+Location Found,Digital evidence
+Collected By,Detective Smith
+Collection Date,2025-10-18 22:25:55
+Collection Method,Digital forensics tool
+Storage Location,Secure digital storage
+
+Database Metadata
+Database Type,SQLite
+File Size (bytes),55462
+Creation Time,2025-10-18T22:25:20.060566
+Modification Time,2025-10-18T22:25:20.065832
+MD5 Checksum,cb42e61a8338362ecb1b8a1f29db139a
+SHA256 Checksum,0780ed60f43fb61214fd42344b0f332ec4e1d7535460d47f132f1cdfaaba2bb3
+Table Count,0
+Record Count,0
+
+Analysis Summary
+Total Tables,0
+Total Records,0
+Temporal Records Found,0
+Deleted Records Found,0
+Suspicious Patterns Found,0
+Search Results Count,0
+Analysis Duration (seconds),0.00
+File Integrity Verified,Yes
+
+Search Results
+No search results found
